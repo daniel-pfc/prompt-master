@@ -1,0 +1,7 @@
+{
+  "name": "prompt-master",
+  "version": "0.1.0",
+  "description": "One click rewrites the rough draft in the message box into a clear, complete prompt before you send it.",
+  "hooks": "./hooks.json",
+  "types": "./index.d.ts"
+}
